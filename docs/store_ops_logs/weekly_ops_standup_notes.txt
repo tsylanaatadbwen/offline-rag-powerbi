@@ -1,0 +1,5 @@
+INTERNAL OPS STANDUP NOTES (WEEKS 5 - 8)
+- Week 5 (Sep 29 - Oct 5): Smooth operations. Avg delivery ~2 days. No courier issues.
+- Week 6 (Oct 6 - Oct 12): Normal volume. Restocked packaging boxes.
+- Week 7 (Oct 13 - Oct 19): Major bottleneck. Two root causes: (1) Backroom thermal label printers failed on Oct 14 while 2 packers were out sick, creating a packing backlog; (2) SwiftPost missed pickups and suffered 48-72 hr transit delays due to the highway strike.
+- Week 8 (Oct 20 - Oct 26): Shifted urgent volume to MetroExpress and replaced broken printers. Delivery speed returned to normal (~2 days).

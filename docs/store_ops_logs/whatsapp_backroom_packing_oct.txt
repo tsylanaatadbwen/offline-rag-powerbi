@@ -1,0 +1,8 @@
+[13/10/2026, 09:14 am] Tariq (Ops Lead): Morning team. Week 7 target is 38-40 dispatches/day. Keep scanning before 4pm cutoff.
+[14/10/2026, 11:42 am] Bilal (Packing): guys both zebra thermal label printers in backroom B died after the voltage surge. cant print waybills
+[14/10/2026, 12:05 pm] Tariq (Ops Lead): Use the backup laser printer on my desk for now and tape the slips manually
+[14/10/2026, 03:50 pm] Bilal (Packing): manual taping is super slow, we only packed 14 orders today. 26 orders from today carrying over to tomorrow
+[15/10/2026, 10:18 am] Sara (Inventory): Hamza and Daniyal both called in sick with flu today. Just me and Bilal on the packing tables
+[15/10/2026, 05:30 pm] Bilal (Packing): backlog is at 55 unshipped parcels now. also SwiftPost rider never showed up for the 5pm pickup
+[16/10/2026, 02:11 pm] Tariq (Ops Lead): New thermal printer and barcode scanner arrived. Clearing backlog over the weekend.
+[20/10/2026, 10:05 am] Bilal (Packing): Week 8 started clean, zero backlog left on the floor.

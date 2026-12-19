@@ -1,0 +1,16 @@
+OAKRIDGE ACADEMY — 2026 TUITION & LATE FEE POLICY (EFFECTIVE FALL 2026)
+Document ID: POL-FIN-2026-04 | Status: ACTIVE
+
+1. Standard Tuition Due Date
+All Fall 2026 tuition vouchers are due on September 10, 2026.
+
+2. Grace Period & 5% Late Penalty Rule
+A 15-day grace period applies after the due date. Any voucher where days past due is strictly greater than 15 days incurs a flat 5% late penalty on top of the billed tuition (tuition_billed * 1.05).
+
+3. Approved Installment Waiver Exemption
+Students with an approved installment waiver are completely exempt from late penalties, even if days past due exceeds 15 days.
+
+4. BI / Reporting Field Reference
+For the Power BI measure named "Overdue Fees With Penalty", sum fee_vouchers[tuition_billed] * 1.05 strictly for rows where:
+- fee_vouchers[days_past_due] > 15
+- AND the related student record has students[installment_waiver] = "No"

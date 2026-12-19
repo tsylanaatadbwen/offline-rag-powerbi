@@ -1,0 +1,14 @@
+From: dispatch-support@swiftpost.example
+To: ops@northline-store.example
+Date: Thu, 15 Oct 2026 18:44:12 +0500
+Subject: RE: Missed Pickups & Transit Delays (Oct 13 - Oct 19 / Week 7)
+
+Hi Tariq,
+
+Confirming that our line-haul trucks between Karachi, Lahore, and Islamabad are currently delayed by 48 to 72 hours due to the inter-city highway transporter strike that started Tuesday night (Oct 13).
+
+Additionally, our local pickup van assigned to your industrial block broke down on Oct 15 and Oct 16, so parcels staged at your backroom were not scanned into our hub until Saturday evening (Oct 17). Normal daily pickups resume Monday, Oct 19.
+
+Regards,
+Zeeshan Ahmed
+Regional Dispatch Coordinator | SwiftPost

@@ -1,0 +1,7 @@
+TICKET LOG EXPORT — FILTER: WEEK 7 (OCT 13 - OCT 19, 2026)
+-----------------------------------------------------------------------
+TKT-9014 | Order: ORD-26-4324 | Courier: SwiftPost | Issue: Customer upset, tracking stuck on "Label Created" before dispatch. Delivered in 4 days vs 2 promised.
+TKT-9019 | Order: ORD-26-4325 | Courier: SwiftPost | Issue: Delivered in 4 days instead of 2. Customer asked for a shipping fee refund.
+TKT-9025 | Order: ORD-26-4326 | Courier: SwiftPost | Issue: Parcel sat at local hub with zero movement during highway strike (5 days total).
+TKT-9031 | Order: ORD-26-4330 | Courier: MetroExpress | Issue: Minor delay (4 days total) because order was packed late during printer outage.
+TKT-9038 | Order: ORD-26-4327 | Courier: SwiftPost | Issue: Customer received order in 5 days, threatened chargeback if not compensated.

@@ -1,0 +1,121 @@
+student_id,grade_level,admission_channel,enrollment_status,installment_waiver
+STU-26-0001,Grade 6,Parent Referral,Active,No
+STU-26-0002,Grade 6,Walk-In,Active,No
+STU-26-0003,Grade 8,Walk-In,Active,No
+STU-26-0004,Grade 4,Social Media,Active,No
+STU-26-0005,Grade 5,Website Form,Active,No
+STU-26-0006,Grade 3,Parent Referral,Active,No
+STU-26-0007,Grade 3,Website Form,Active,No
+STU-26-0008,Grade 5,Website Form,Active,No
+STU-26-0009,Grade 7,Website Form,Active,No
+STU-26-0010,Grade 6,Walk-In,Active,No
+STU-26-0011,Grade 8,Website Form,Active,No
+STU-26-0012,Grade 1,Walk-In,Active,No
+STU-26-0013,Grade 5,Parent Referral,Active,No
+STU-26-0014,Grade 1,Website Form,Active,No
+STU-26-0015,Grade 4,Parent Referral,Active,No
+STU-26-0016,Grade 7,Website Form,Active,No
+STU-26-0017,Grade 2,Social Media,Active,No
+STU-26-0018,Grade 6,Parent Referral,Active,No
+STU-26-0019,Grade 4,Website Form,Active,No
+STU-26-0020,Grade 1,Social Media,Active,No
+STU-26-0021,Grade 8,Social Media,Active,No
+STU-26-0022,Grade 6,Social Media,Active,No
+STU-26-0023,Grade 5,Parent Referral,Active,No
+STU-26-0024,Grade 5,Website Form,Active,No
+STU-26-0025,Grade 6,Walk-In,Active,No
+STU-26-0026,Grade 5,Walk-In,Active,No
+STU-26-0027,Grade 4,Walk-In,Active,No
+STU-26-0028,Grade 7,Social Media,Active,No
+STU-26-0029,Grade 2,Social Media,Active,No
+STU-26-0030,Grade 6,Website Form,Active,No
+STU-26-0031,Grade 4,Website Form,Active,No
+STU-26-0032,Grade 1,Social Media,Active,No
+STU-26-0033,Grade 6,Website Form,Active,No
+STU-26-0034,Grade 3,Website Form,Active,No
+STU-26-0035,Grade 6,Parent Referral,Active,No
+STU-26-0036,Grade 4,Parent Referral,Active,No
+STU-26-0037,Grade 5,Parent Referral,Active,No
+STU-26-0038,Grade 8,Parent Referral,Active,No
+STU-26-0039,Grade 5,Parent Referral,Active,No
+STU-26-0040,Grade 7,Website Form,Active,No
+STU-26-0041,Grade 5,Walk-In,Active,No
+STU-26-0042,Grade 2,Parent Referral,Active,No
+STU-26-0043,Grade 5,Website Form,Active,No
+STU-26-0044,Grade 5,Parent Referral,Active,No
+STU-26-0045,Grade 4,Social Media,Active,No
+STU-26-0046,Grade 4,Social Media,Active,No
+STU-26-0047,Grade 7,Parent Referral,Active,No
+STU-26-0048,Grade 3,Walk-In,Active,No
+STU-26-0049,Grade 8,Website Form,Active,No
+STU-26-0050,Grade 6,Parent Referral,Active,No
+STU-26-0051,Grade 4,Walk-In,Active,No
+STU-26-0052,Grade 3,Walk-In,Active,No
+STU-26-0053,Grade 3,Parent Referral,Active,No
+STU-26-0054,Grade 5,Walk-In,Active,No
+STU-26-0055,Grade 8,Website Form,Active,No
+STU-26-0056,Grade 8,Parent Referral,Active,No
+STU-26-0057,Grade 6,Social Media,Active,No
+STU-26-0058,Grade 5,Social Media,Active,No
+STU-26-0059,Grade 6,Parent Referral,Active,No
+STU-26-0060,Grade 7,Website Form,Active,No
+STU-26-0061,Grade 7,Walk-In,Active,No
+STU-26-0062,Grade 8,Parent Referral,Active,No
+STU-26-0063,Grade 5,Website Form,Active,No
+STU-26-0064,Grade 5,Parent Referral,Active,No
+STU-26-0065,Grade 1,Parent Referral,Active,No
+STU-26-0066,Grade 4,Walk-In,Active,No
+STU-26-0067,Grade 5,Social Media,Active,No
+STU-26-0068,Grade 5,Walk-In,Active,No
+STU-26-0069,Grade 4,Social Media,Active,No
+STU-26-0070,Grade 3,Website Form,Active,No
+STU-26-0071,Grade 8,Social Media,Active,No
+STU-26-0072,Grade 2,Website Form,Active,No
+STU-26-0073,Grade 2,Walk-In,Active,No
+STU-26-0074,Grade 3,Social Media,Active,No
+STU-26-0075,Grade 8,Walk-In,Active,No
+STU-26-0076,Grade 8,Walk-In,Active,No
+STU-26-0077,Grade 8,Social Media,Active,No
+STU-26-0078,Grade 1,Website Form,Active,No
+STU-26-0079,Grade 1,Website Form,Active,No
+STU-26-0080,Grade 4,Walk-In,Active,No
+STU-26-0081,Grade 6,Walk-In,Active,No
+STU-26-0082,Grade 8,Walk-In,Active,No
+STU-26-0083,Grade 3,Social Media,Active,No
+STU-26-0084,Grade 7,Website Form,Active,No
+STU-26-0085,Grade 2,Social Media,Active,No
+STU-26-0086,Grade 3,Website Form,Active,Yes
+STU-26-0087,Grade 1,Walk-In,Active,Yes
+STU-26-0088,Grade 7,Website Form,Active,Yes
+STU-26-0089,Grade 8,Parent Referral,Active,Yes
+STU-26-0090,Grade 4,Walk-In,Active,Yes
+STU-26-0091,Grade 1,Social Media,Active,Yes
+STU-26-0092,Grade 2,Walk-In,Active,Yes
+STU-26-0093,Grade 4,Walk-In,Active,Yes
+STU-26-0094,Grade 4,Social Media,Active,Yes
+STU-26-0095,Grade 5,Social Media,Active,Yes
+STU-26-0096,Grade 4,Parent Referral,Active,Yes
+STU-26-0097,Grade 4,Website Form,Active,Yes
+STU-26-0098,Grade 1,Social Media,Active,Yes
+STU-26-0099,Grade 8,Walk-In,Active,Yes
+STU-26-0100,Grade 6,Website Form,Active,Yes
+STU-26-0101,Grade 5,Website Form,Active,No
+STU-26-0102,Grade 8,Social Media,Active,No
+STU-26-0103,Grade 3,Website Form,Active,No
+STU-26-0104,Grade 7,Website Form,Active,No
+STU-26-0105,Grade 4,Parent Referral,Active,No
+STU-26-0106,Grade 2,Website Form,Active,No
+STU-26-0107,Grade 4,Walk-In,Active,No
+STU-26-0108,Grade 1,Walk-In,Active,No
+STU-26-0109,Grade 4,Website Form,Active,No
+STU-26-0110,Grade 5,Walk-In,Active,No
+STU-26-0111,Grade 2,Website Form,Active,No
+STU-26-0112,Grade 4,Website Form,Active,No
+STU-26-0113,Grade 6,Parent Referral,Active,No
+STU-26-0114,Grade 6,Parent Referral,Active,No
+STU-26-0115,Grade 8,Website Form,Active,No
+STU-26-0116,Grade 8,Parent Referral,Active,No
+STU-26-0117,Grade 6,Website Form,Active,No
+STU-26-0118,Grade 4,Social Media,Active,No
+STU-26-0119,Grade 7,Parent Referral,Active,No
+STU-26-0120,Grade 6,Social Media,Active,No
