@@ -1,0 +1,26 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-PK
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["store_shipments","fee_vouchers","payments","students"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table store_shipments
+ref table DateTableTemplate_9d51c5b9-de55-4696-bad1-c040734563fb
+ref table LocalDateTable_46e57e42-10dd-4620-986f-0d5b725b4ea7
+ref table fee_vouchers
+ref table LocalDateTable_71fed43b-feb8-45d8-9bdb-3d36ed44ef7f
+ref table payments
+ref table LocalDateTable_d466d70f-f721-4001-a997-0ff1dbaae690
+ref table students
+
+ref cultureInfo en-US
+

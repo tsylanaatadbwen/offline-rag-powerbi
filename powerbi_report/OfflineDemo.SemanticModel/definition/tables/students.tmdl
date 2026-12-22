@@ -1,0 +1,58 @@
+table students
+	lineageTag: 244db07d-c997-4451-8062-2cd32c9d4104
+
+	column student_id
+		dataType: string
+		lineageTag: 03a46b96-b4bc-4482-a360-b1c315448e21
+		summarizeBy: none
+		sourceColumn: student_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column grade_level
+		dataType: string
+		lineageTag: 624339f9-36dc-4428-859c-633880fb5652
+		summarizeBy: none
+		sourceColumn: grade_level
+
+		annotation SummarizationSetBy = Automatic
+
+	column admission_channel
+		dataType: string
+		lineageTag: ba4545c2-da52-475a-bfc8-9384d3dfe26d
+		summarizeBy: none
+		sourceColumn: admission_channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column enrollment_status
+		dataType: string
+		lineageTag: e8805193-5d3b-4291-be7d-da8ee29d99e8
+		summarizeBy: none
+		sourceColumn: enrollment_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column installment_waiver
+		dataType: string
+		lineageTag: 26e0f0a6-9a10-4dff-8619-8381695cbd63
+		summarizeBy: none
+		sourceColumn: installment_waiver
+
+		annotation SummarizationSetBy = Automatic
+
+	partition students = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\usama\Desktop\offline_RAG\data\school\students.csv"),[Delimiter=",", Columns=5, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}, {"Column2", type text}, {"Column3", type text}, {"Column4", type text}, {"Column5", type text}}),
+				    #"Promoted Headers" = Table.PromoteHeaders(#"Changed Type", [PromoteAllScalars=true]),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Promoted Headers",{{"student_id", type text}, {"grade_level", type text}, {"admission_channel", type text}, {"enrollment_status", type text}, {"installment_waiver", type text}})
+				in
+				    #"Changed Type1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

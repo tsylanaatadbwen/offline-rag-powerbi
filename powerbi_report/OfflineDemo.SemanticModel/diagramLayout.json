@@ -1,0 +1,74 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 11,
+            "y": 315
+          },
+          "nodeIndex": "store_shipments",
+          "nodeLineageTag": "c499521c-0fcb-4cda-b613-199703a1728e",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 477,
+            "y": 0
+          },
+          "nodeIndex": "fee_vouchers",
+          "nodeLineageTag": "498b473b-fc9e-4a9a-b8f4-fa004e5b092d",
+          "size": {
+            "height": 259,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 896,
+            "y": 0
+          },
+          "nodeIndex": "payments",
+          "nodeLineageTag": "d0f939fd-4d07-4967-b51f-f239c39fea04",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 22,
+            "y": 0
+          },
+          "nodeIndex": "students",
+          "nodeLineageTag": "244db07d-c997-4451-8062-2cd32c9d4104",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 3
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

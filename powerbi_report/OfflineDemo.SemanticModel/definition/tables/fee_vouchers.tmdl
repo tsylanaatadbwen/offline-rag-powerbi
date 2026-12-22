@@ -1,0 +1,81 @@
+table fee_vouchers
+	lineageTag: 498b473b-fc9e-4a9a-b8f4-fa004e5b092d
+
+	column voucher_id
+		dataType: string
+		lineageTag: f27a820f-d241-4b77-804c-67cf71670849
+		summarizeBy: none
+		sourceColumn: voucher_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column student_id
+		dataType: string
+		lineageTag: 09e8a2b5-d9a0-4b11-9719-b570675b204c
+		summarizeBy: none
+		sourceColumn: student_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column term
+		dataType: string
+		lineageTag: 45ae04ff-77a6-46bd-b07e-cd1f79d88597
+		summarizeBy: none
+		sourceColumn: term
+
+		annotation SummarizationSetBy = Automatic
+
+	column tuition_billed
+		dataType: int64
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: a0ac3f65-4216-4ace-bc0f-b9a50a2d16bd
+		summarizeBy: sum
+		sourceColumn: tuition_billed
+
+		annotation SummarizationSetBy = Automatic
+
+	column due_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 25495a32-815c-4882-85f5-00014cea2cce
+		summarizeBy: none
+		sourceColumn: due_date
+
+		variation Variation
+			isDefault
+			relationship: 3346fd9a-4ed5-4a4d-8e19-28f9e0a99cf8
+			defaultHierarchy: LocalDateTable_71fed43b-feb8-45d8-9bdb-3d36ed44ef7f.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column days_past_due
+		dataType: int64
+		formatString: 0
+		lineageTag: 16e433f2-f996-4e2e-a728-89a351ef62dd
+		summarizeBy: sum
+		sourceColumn: days_past_due
+
+		annotation SummarizationSetBy = Automatic
+
+	column payment_status
+		dataType: string
+		lineageTag: b91cf1dc-c0d5-4562-8252-5c28865c08bc
+		summarizeBy: none
+		sourceColumn: payment_status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fee_vouchers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\usama\Desktop\offline_RAG\data\school\fee_vouchers.csv"),[Delimiter=",", Columns=7, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"voucher_id", type text}, {"student_id", type text}, {"term", type text}, {"tuition_billed", Int64.Type}, {"due_date", type date}, {"days_past_due", Int64.Type}, {"payment_status", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

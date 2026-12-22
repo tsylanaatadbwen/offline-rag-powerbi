@@ -1,0 +1,72 @@
+table payments
+	lineageTag: d0f939fd-4d07-4967-b51f-f239c39fea04
+
+	column payment_id
+		dataType: string
+		lineageTag: 929934b8-73d7-4445-87f1-f5c8187e0e59
+		summarizeBy: none
+		sourceColumn: payment_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column voucher_id
+		dataType: string
+		lineageTag: a45b0ef0-994a-4a14-9d81-95b2f39480c6
+		summarizeBy: none
+		sourceColumn: voucher_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column student_id
+		dataType: string
+		lineageTag: 540f4646-6599-44a7-8b43-5c3808c69cea
+		summarizeBy: none
+		sourceColumn: student_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column payment_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: bdf84d5d-2b8f-4237-a5eb-a4106d942e7a
+		summarizeBy: none
+		sourceColumn: payment_date
+
+		variation Variation
+			isDefault
+			relationship: 5b78ec7d-e5ce-4a7b-a2be-7972653af172
+			defaultHierarchy: LocalDateTable_d466d70f-f721-4001-a997-0ff1dbaae690.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column amount_paid
+		dataType: int64
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: c903800f-6595-4d2d-837b-d879a35fa9d2
+		summarizeBy: sum
+		sourceColumn: amount_paid
+
+		annotation SummarizationSetBy = Automatic
+
+	column payment_method
+		dataType: string
+		lineageTag: 253ce949-0d91-475e-884e-3a8e6d4a9a26
+		summarizeBy: none
+		sourceColumn: payment_method
+
+		annotation SummarizationSetBy = Automatic
+
+	partition payments = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\usama\Desktop\offline_RAG\data\school\payments.csv"),[Delimiter=",", Columns=6, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"payment_id", type text}, {"voucher_id", type text}, {"student_id", type text}, {"payment_date", type date}, {"amount_paid", Int64.Type}, {"payment_method", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

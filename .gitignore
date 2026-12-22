@@ -4,3 +4,5 @@ __pycache__/
 .env
 *.abf
 localSettings.json
+# Ignore binary Power BI backups
+*.pbix

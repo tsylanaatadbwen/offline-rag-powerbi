@@ -1,0 +1,23 @@
+relationship f0c4b85d-17c3-4013-a6a5-bb178ef72876
+	joinOnDateBehavior: datePartOnly
+	fromColumn: store_shipments.order_date
+	toColumn: LocalDateTable_46e57e42-10dd-4620-986f-0d5b725b4ea7.Date
+
+relationship 3346fd9a-4ed5-4a4d-8e19-28f9e0a99cf8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fee_vouchers.due_date
+	toColumn: LocalDateTable_71fed43b-feb8-45d8-9bdb-3d36ed44ef7f.Date
+
+relationship 5b78ec7d-e5ce-4a7b-a2be-7972653af172
+	joinOnDateBehavior: datePartOnly
+	fromColumn: payments.payment_date
+	toColumn: LocalDateTable_d466d70f-f721-4001-a997-0ff1dbaae690.Date
+
+relationship AutoDetected_abb04908-80ed-48ec-b649-343610a68cd5
+	fromColumn: payments.voucher_id
+	toColumn: fee_vouchers.voucher_id
+
+relationship 46b3e8b5-f6c9-ed33-1db6-ee3a96470d02
+	fromColumn: fee_vouchers.student_id
+	toColumn: students.student_id
+
