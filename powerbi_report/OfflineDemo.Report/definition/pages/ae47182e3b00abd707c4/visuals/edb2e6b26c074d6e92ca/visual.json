@@ -4,10 +4,10 @@
   "position": {
     "x": 976,
     "y": 400,
-    "z": 2,
+    "z": 2000,
     "height": 640,
     "width": 911,
-    "tabOrder": 2
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "tableEx",
@@ -185,81 +185,6 @@
   },
   "filterConfig": {
     "filters": [
-      {
-        "name": "ea343990b5c56778d23a",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "students"
-              }
-            },
-            "Property": "student_id"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "08d583deceb5b24bce5d",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "students"
-              }
-            },
-            "Property": "grade_level"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "2c0953e54180057859ce",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "students"
-              }
-            },
-            "Property": "installment_waiver"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "47dab281c49090c708a7",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fee_vouchers"
-              }
-            },
-            "Property": "days_past_due"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "b656a610dab06089aa02",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "fee_vouchers"
-                  }
-                },
-                "Property": "tuition_billed"
-              }
-            },
-            "Function": 0
-          }
-        },
-        "type": "Advanced"
-      },
       {
         "name": "031e9ed7cde00451a4bd",
         "field": {

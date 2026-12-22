@@ -10,7 +10,7 @@ TMDL_PATH = Path(
 )
 
 # Matches the exact escaped dollar format from fee_vouchers.tmdl, plus cents
-CURRENCY_FORMAT = r"\$#,0.00;(\$#,0.00);\$#,0.00"
+CURRENCY_FORMAT = r"\$#,0;(\$#,0);\$#,0"
 
 # Guard so random clipboard text (notes, URLs) never triggers a prompt
 DAX_KEYWORDS = re.compile(

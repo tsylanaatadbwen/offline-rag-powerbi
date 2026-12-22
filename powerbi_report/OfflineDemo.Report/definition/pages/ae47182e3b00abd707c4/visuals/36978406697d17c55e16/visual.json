@@ -4,10 +4,10 @@
   "position": {
     "x": 32,
     "y": 400,
-    "z": 1,
+    "z": 1000,
     "height": 640,
     "width": 912,
-    "tabOrder": 1
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "clusteredColumnChart",
@@ -176,56 +176,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "efff6d2fc2e866e73d40",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fee_vouchers"
-              }
-            },
-            "Property": "payment_status"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "28f5f017c9774b266682",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "fee_vouchers"
-                  }
-                },
-                "Property": "voucher_id"
-              }
-            },
-            "Function": 5
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "942600a446c460ccc6c3",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "students"
-              }
-            },
-            "Property": "installment_waiver"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }
