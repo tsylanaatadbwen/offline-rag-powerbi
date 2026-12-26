@@ -4,7 +4,7 @@
 
 A working proof-of-concept pairing **local RAG** (retrieval-augmented generation, meaning the AI searches your own files first and cites them instead of guessing from memory) with **Power BI Desktop**, running 100% offline on one PC with zero data sent to ChatGPT, Claude, or any cloud service.
 
-**Demo video (4:30):** Watch the full live run on LinkedIn (link added right after posting).
+**Demo video (4:30):** [Watch the full live run on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7542659248112078849/)
 
 > Internet access is physically disabled at `00:20` via `ncpa.cpl` before any prompts are sent. The disconnected network icon stays visible in the taskbar through the rest of the demo.
 
